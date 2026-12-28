@@ -1,27 +1,37 @@
 {
-  "background_color": "#ffffff",
-  "dir": "ltr",
+  "id": "./",
+  "name": "El Arquero del Carpio",
+  "short_name": "Arquero",
+  "description": "Compendio de hábitos y misiones del Arquero del Carpio.",
+  "lang": "es",
+  "start_url": "./index.html",
+  "scope": "./",
   "display": "standalone",
-  "name": "astrolunio-igneo.github",
   "orientation": "any",
-  "scope": "/",
-  "short_name": "astrolunio-igneo.github",
-  "start_url": "/",
+  "background_color": "#0d0b08",
   "theme_color": "#0d0b08",
+  "categories": [
+    "games",
+    "productivity"
+  ],
   "icons": [
     {
-      "src": "https://astrolunio-igneo.github.io/Marquez.Del.Nuevo.Mundo/icon-192.png",
-      "type": "image/png",
+      "src": "icons/icon-192.png",
       "sizes": "192x192",
-      "isSquare": true,
-      "isPng": true,
-      "isWebp": false,
-      "isJpg": false,
-      "width": 192,
-      "is512x512": false,
-      "is256x256": false,
-      "is192x192": true
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
-  ],
-  "id": "io.github.astrolunio_igneo.twa"
+  ]
 }
